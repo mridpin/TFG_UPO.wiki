@@ -12,10 +12,11 @@
 3. Ejecutar el fichero jar mediante el terminal:
 `java -jar rol-0.0.1-SNAPSHOT.jar`
 
-4. Podemos abrir la base de datos desde el navegador mediante el enlace localhost:8080/h2, e introducir las credenciales por defecto
-
+4. Podemos abrir la base de datos desde el navegador mediante el enlace localhost:8080/h2, e introducir las credenciales por defecto. Podemos consultar los datos creados realizando consultas SELECT * FROM table y seleccionando "Run". Las consultas se crear automáticamente al hacer clic en una tabla.
+![instrucciones](https://imgur.com/a/7vJkJnB)
+![consultas](https://imgur.com/a/bZZ9tW8)
 5. Para abrir la aplicacion, simplemente navegamos a localhost:8080 en el navegador
 
 6. Para cerrar la aplicación, presionar Ctrl+C en el terminal.
 
-La base de datos es "in memory", por lo que los datos se perderán al cerrar la aplicación.
+La base de datos es "in memory", por lo que los datos se perderán al cerrar la aplicación. Esto será así solo durante el desarrollo
