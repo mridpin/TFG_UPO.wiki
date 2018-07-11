@@ -9,7 +9,7 @@
 2. Abrir el terminal ("Powershell" o "cmd" en Windows o "Terminal" en Mac) y desplazarse a la ubicación del fichero jar mediante el comando "cd". Si colocamos la carpeta app en el escritorio (recomendado por sencillez):
 `cd Desktop\APP`
 
-3. Ejecutar el fichero jar mediante el terminal:
+3. Ejecutar el fichero jar mediante el siguiente comando en el terminal:
 `java -jar rol-0.0.1-SNAPSHOT.jar`
 
 4. Podemos abrir la base de datos desde el navegador mediante el enlace localhost:8080/h2, e introducir las credenciales por defecto. Podemos consultar los datos creados realizando consultas SELECT * FROM table y seleccionando "Run". Las consultas se crear automáticamente al hacer clic en una tabla.
