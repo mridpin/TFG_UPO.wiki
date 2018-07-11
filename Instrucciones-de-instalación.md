@@ -5,7 +5,7 @@
 ***
 
 ## Pasos a seguir
-1. [Descargar ](https://mega.nz/#!0JtzAZaI!a6dwaxrAJ3gFZ47zqHv_7tcTn3G9ay15asTYqyjv4yE) y descomprimir el zip, dejando el fichero jar y las dos carpetas en la misma ubicación.
+1. [Descargar ](https://mega.nz/#!0JtzAZaI!a6dwaxrAJ3gFZ47zqHv_7tcTn3G9ay15asTYqyjv4yE) y descomprimir el zip, dejando el fichero jar y las dos carpetas en la misma ubicación. Se incluyen imágenes y ficheros de ejemplo para el uso de la aplicación.
 2. Abrir el terminal ("Powershell" o "cmd" en Windows o "Terminal" en Mac) y desplazarse a la ubicación del fichero jar mediante el comando "cd". Si colocamos la carpeta app en el escritorio (recomendado por sencillez):
 `cd Desktop\APP`
 
