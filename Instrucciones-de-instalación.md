@@ -13,7 +13,7 @@
 `java -jar rol-0.0.1-SNAPSHOT.jar`
 
 4. Podemos abrir la base de datos desde el navegador mediante el enlace localhost:8080/h2, e introducir las credenciales por defecto. Podemos consultar los datos creados realizando consultas SELECT * FROM table y seleccionando "Run". Las consultas se crear automáticamente al hacer clic en una tabla.
-![instrucciones](https://imgur.com/a/7vJkJnB)
+![instrucciones](https://imgur.com/NfTaBCa)
 ![consultas](https://imgur.com/a/bZZ9tW8)
 5. Para abrir la aplicacion, simplemente navegamos a localhost:8080 en el navegador
 
